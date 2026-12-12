@@ -1,7 +1,7 @@
-using Server.Domain.Enums;
-using Server.Domain.Exceptions;
+using Domain.Enums;
+using Domain.Exceptions;
 
-namespace Server.Domain.Entities;
+namespace Domain.Entities;
 
 public sealed class HotelRoom : BaseEntity
 {

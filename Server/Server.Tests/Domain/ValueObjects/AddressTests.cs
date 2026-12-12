@@ -1,6 +1,6 @@
 using FluentAssertions;
-using Server.Domain.Exceptions;
-using Server.Domain.ValueObjects;
+using Domain.Exceptions;
+using Domain.ValueObjects;
 
 namespace Server.Tests.Domain.ValueObjects;
 

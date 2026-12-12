@@ -1,7 +1,7 @@
-using Server.Domain.Exceptions;
-using Server.Domain.ValueObjects;
+using Domain.Exceptions;
+using Domain.ValueObjects;
 
-namespace Server.Domain.Entities;
+namespace Domain.Entities;
 
 public sealed class Employee : BaseEntity
 {

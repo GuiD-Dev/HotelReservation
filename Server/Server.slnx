@@ -2,6 +2,6 @@
   <Project Path="Server.CrossCutting/Server.CrossCutting.csproj" />
   <Project Path="Presentation/Presentation.csproj" />
   <Project Path="Application/Application.csproj" />
-  <Project Path="Server.Domain/Server.Domain.csproj" />
+  <Project Path="Domain/Domain.csproj" />
   <Project Path="Infrastructure/Infrastructure.csproj" />
 </Solution>

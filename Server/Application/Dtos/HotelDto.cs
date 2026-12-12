@@ -1,5 +1,5 @@
-using Server.Domain.Entities;
-using Server.Domain.ValueObjects;
+using Domain.Entities;
+using Domain.ValueObjects;
 
 namespace Application.Dtos;
 

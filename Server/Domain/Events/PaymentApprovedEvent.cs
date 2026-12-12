@@ -1,4 +1,4 @@
-namespace Server.Domain.Events;
+namespace Domain.Events;
 
 public record PaymentApprovedEvent(
   int Id,

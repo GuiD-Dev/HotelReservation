@@ -1,8 +1,8 @@
 ﻿using Application.Dtos;
 using Application.Interfaces;
-using Server.Domain.Entities;
-using Server.Domain.Interfaces;
-using Server.Domain.ValueObjects;
+using Domain.Entities;
+using Domain.Interfaces;
+using Domain.ValueObjects;
 
 namespace Application.Services;
 

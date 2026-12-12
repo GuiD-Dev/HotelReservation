@@ -1,7 +1,7 @@
 ﻿using FluentAssertions;
-using Server.Domain.Entities;
-using Server.Domain.Exceptions;
-using Server.Domain.ValueObjects;
+using Domain.Entities;
+using Domain.Exceptions;
+using Domain.ValueObjects;
 
 namespace Server.Tests.Domain.Entities;
 

@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations.Schema;
-using Server.Domain.Exceptions;
+using Domain.Exceptions;
 
-namespace Server.Domain.ValueObjects;
+namespace Domain.ValueObjects;
 
 public sealed record Address
 {

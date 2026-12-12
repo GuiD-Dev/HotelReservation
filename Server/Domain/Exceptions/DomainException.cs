@@ -1,4 +1,4 @@
-namespace Server.Domain.Exceptions;
+namespace Domain.Exceptions;
 
 public class DomainException(string message) : Exception(message)
 {

@@ -1,5 +1,5 @@
-using Server.Domain.Entities;
-using Server.Domain.Interfaces;
+using Domain.Entities;
+using Domain.Interfaces;
 using Infrastructure.DBContexts;
 using Microsoft.EntityFrameworkCore;
 

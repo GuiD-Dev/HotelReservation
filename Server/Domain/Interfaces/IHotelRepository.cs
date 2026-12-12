@@ -1,6 +1,6 @@
-using Server.Domain.Entities;
+using Domain.Entities;
 
-namespace Server.Domain.Interfaces;
+namespace Domain.Interfaces;
 
 public interface IHotelRepository
 {

@@ -1,7 +1,7 @@
 ﻿using FluentAssertions;
-using Server.Domain.Entities;
-using Server.Domain.Enums;
-using Server.Domain.Exceptions;
+using Domain.Entities;
+using Domain.Enums;
+using Domain.Exceptions;
 
 namespace Server.Tests.Domain.Entities;
 

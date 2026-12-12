@@ -1,6 +1,6 @@
-using Server.Domain.Exceptions;
+using Domain.Exceptions;
 
-namespace Server.Domain.Entities;
+namespace Domain.Entities;
 
 public sealed class Reservation : BaseEntity
 {

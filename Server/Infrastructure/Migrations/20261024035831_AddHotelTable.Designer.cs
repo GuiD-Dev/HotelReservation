@@ -25,7 +25,7 @@ namespace Infrastructure.Migrations
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
 
-            modelBuilder.Entity("Server.Domain.Entities.Hotel", b =>
+            modelBuilder.Entity("Domain.Entities.Hotel", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -49,9 +49,9 @@ namespace Infrastructure.Migrations
                     b.ToTable("hotel", (string)null);
                 });
 
-            modelBuilder.Entity("Server.Domain.Entities.Hotel", b =>
+            modelBuilder.Entity("Domain.Entities.Hotel", b =>
                 {
-                    b.OwnsOne("Server.Domain.ValueObjects.Address", "Address", b1 =>
+                    b.OwnsOne("Domain.ValueObjects.Address", "Address", b1 =>
                         {
                             b1.Property<int>("HotelId")
                                 .HasColumnType("integer");

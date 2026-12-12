@@ -1,4 +1,4 @@
-﻿namespace Server.Domain.Entities;
+﻿namespace Domain.Entities;
 
 public class BaseEntity
 {

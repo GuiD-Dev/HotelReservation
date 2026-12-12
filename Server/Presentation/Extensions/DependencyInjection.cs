@@ -7,7 +7,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Domain.Interfaces;
 
-namespace CrossCutting;
+namespace Presentation.Extensions;
 
 public static class DependencyInjection
 {

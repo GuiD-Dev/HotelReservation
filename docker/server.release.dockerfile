@@ -7,7 +7,6 @@ COPY ./Server/Server.Domain/ ./Server.Domain/
 COPY ./Server/Application/ ./Application/
 COPY ./Server/Presentation/ ./Presentation/
 COPY ./Server/Infrastructure/ ./Infrastructure/
-COPY ./Server/Server.CrossCutting/ ./Server.CrossCutting/
 
 RUN dotnet restore
 RUN dotnet publish -o out

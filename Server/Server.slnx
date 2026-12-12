@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Server.CrossCutting/Server.CrossCutting.csproj" />
+  <Project Path="Server.API/Server.API.csproj" />
+  <Project Path="Server.Application/Server.Application.csproj" />
+  <Project Path="Server.Domain/Server.Domain.csproj" />
+  <Project Path="Server.Infrastructure/Server.Infrastructure.csproj" />
+</Solution>

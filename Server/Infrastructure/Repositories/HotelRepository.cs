@@ -1,9 +1,9 @@
 using Server.Domain.Entities;
 using Server.Domain.Interfaces;
-using Server.Infrastructure.DBContexts;
+using Infrastructure.DBContexts;
 using Microsoft.EntityFrameworkCore;
 
-namespace Server.Infrastructure.Repositories;
+namespace Infrastructure.Repositories;
 
 public class HotelRepository(PgSQLContext context) : IHotelRepository
 {

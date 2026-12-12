@@ -4,11 +4,11 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
-using Server.Infrastructure.DBContexts;
+using Infrastructure.DBContexts;
 
 #nullable disable
 
-namespace Server.Infrastructure.Migrations
+namespace Infrastructure.Migrations
 {
     [DbContext(typeof(PgSQLContext))]
     partial class PgSQLContextModelSnapshot : ModelSnapshot

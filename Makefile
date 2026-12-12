@@ -15,12 +15,12 @@ connect-db-to-network: ensure-docker-network
 
 add-migration:
 	dotnet ef migrations add $(NAME) \
-		--project Server/Server.Infrastructure \
+		--project Server/Infrastructure \
 		--startup-project Server/Presentation
 
 apply-migrations:
 	dotnet ef database update \
-		--project Server/Server.Infrastructure \
+		--project Server/Infrastructure \
 		--startup-project Server/Presentation
 
 build-dev-server:

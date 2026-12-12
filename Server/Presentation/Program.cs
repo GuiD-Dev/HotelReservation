@@ -1,5 +1,5 @@
 using CrossCutting;
-using Server.Infrastructure.DBContexts;
+using Infrastructure.DBContexts;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);

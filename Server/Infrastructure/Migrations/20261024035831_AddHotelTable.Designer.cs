@@ -5,11 +5,11 @@ using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Migrations;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
-using Server.Infrastructure.DBContexts;
+using Infrastructure.DBContexts;
 
 #nullable disable
 
-namespace Server.Infrastructure.Migrations
+namespace Infrastructure.Migrations
 {
     [DbContext(typeof(PgSQLContext))]
     [Migration("20261024035831_AddHotelTable")]

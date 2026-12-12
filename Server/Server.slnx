@@ -3,5 +3,5 @@
   <Project Path="Presentation/Presentation.csproj" />
   <Project Path="Application/Application.csproj" />
   <Project Path="Server.Domain/Server.Domain.csproj" />
-  <Project Path="Server.Infrastructure/Server.Infrastructure.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
 </Solution>

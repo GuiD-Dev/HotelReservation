@@ -2,7 +2,7 @@ using Server.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace Server.Infrastructure.Configurations;
+namespace Infrastructure.Configurations;
 
 public class HotelConfiguration : IEntityTypeConfiguration<Hotel>
 {

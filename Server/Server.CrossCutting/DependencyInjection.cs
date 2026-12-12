@@ -1,7 +1,7 @@
 ﻿using Application.Interfaces;
 using Application.Services;
-using Server.Infrastructure.DBContexts;
-using Server.Infrastructure.Repositories;
+using Infrastructure.DBContexts;
+using Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;

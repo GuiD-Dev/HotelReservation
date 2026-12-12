@@ -1,7 +1,7 @@
 ﻿using Server.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 
-namespace Server.Infrastructure.DBContexts;
+namespace Infrastructure.DBContexts;
 
 public class PgSQLContext(DbContextOptions<PgSQLContext> options) : DbContext(options)
 {

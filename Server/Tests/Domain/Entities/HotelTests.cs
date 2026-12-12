@@ -3,7 +3,7 @@ using Domain.Entities;
 using Domain.Exceptions;
 using Domain.ValueObjects;
 
-namespace Server.Tests.Domain.Entities;
+namespace Tests.Domain.Entities;
 
 public class HotelTests : IBaseTests
 {

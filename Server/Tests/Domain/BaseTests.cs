@@ -1,4 +1,4 @@
-namespace Server.Tests.Domain;
+namespace Tests.Domain;
 
 public interface IBaseTests
 {

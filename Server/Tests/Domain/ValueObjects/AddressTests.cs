@@ -2,7 +2,7 @@ using FluentAssertions;
 using Domain.Exceptions;
 using Domain.ValueObjects;
 
-namespace Server.Tests.Domain.ValueObjects;
+namespace Tests.Domain.ValueObjects;
 
 public class AddressTests : IBaseTests
 {

@@ -3,7 +3,7 @@ using Domain.Entities;
 using Domain.Enums;
 using Domain.Exceptions;
 
-namespace Server.Tests.Domain.Entities;
+namespace Tests.Domain.Entities;
 
 public class HotelRoomTests : IBaseTests
 {

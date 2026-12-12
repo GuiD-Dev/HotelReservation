@@ -16,12 +16,12 @@ connect-db-to-network: ensure-docker-network
 add-migration:
 	dotnet ef migrations add $(NAME) \
 		--project Server/Server.Infrastructure \
-		--startup-project Server/Server.API
+		--startup-project Server/Presentation
 
 apply-migrations:
 	dotnet ef database update \
 		--project Server/Server.Infrastructure \
-		--startup-project Server/Server.API
+		--startup-project Server/Presentation
 
 build-dev-server:
 	docker build -f docker/server.development.dockerfile -t hotel-reservation-server .

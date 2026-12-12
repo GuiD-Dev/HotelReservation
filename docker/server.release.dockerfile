@@ -5,7 +5,7 @@ WORKDIR /App
 COPY ./Server/Server.slnx .
 COPY ./Server/Server.Domain/ ./Server.Domain/
 COPY ./Server/Server.Application/ ./Server.Application/
-COPY ./Server/Server.API/ ./Server.API/
+COPY ./Server/Presentation/ ./Presentation/
 COPY ./Server/Server.Infrastructure/ ./Server.Infrastructure/
 COPY ./Server/Server.CrossCutting/ ./Server.CrossCutting/
 
@@ -16,4 +16,4 @@ FROM mcr.microsoft.com/dotnet/aspnet:10.0
 WORKDIR /App
 COPY --from=build /App/out .
 
-ENTRYPOINT ["dotnet", "Server.API.dll"]
+ENTRYPOINT ["dotnet", "Presentation.dll"]

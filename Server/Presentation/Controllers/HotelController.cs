@@ -2,7 +2,7 @@ using Server.Application.DTOs;
 using Server.Application.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
-namespace HotelReservation.API.Controllers;
+namespace Presentation.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]

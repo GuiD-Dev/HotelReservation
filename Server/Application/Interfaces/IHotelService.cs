@@ -1,6 +1,6 @@
-using Server.Application.DTOs;
+using Application.Dtos;
 
-namespace Server.Application.Interfaces;
+namespace Application.Interfaces;
 
 public interface IHotelService
 {

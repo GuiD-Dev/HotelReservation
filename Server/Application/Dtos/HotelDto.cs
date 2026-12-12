@@ -1,7 +1,7 @@
 using Server.Domain.Entities;
 using Server.Domain.ValueObjects;
 
-namespace Server.Application.DTOs;
+namespace Application.Dtos;
 
 public class HotelResponse
 {

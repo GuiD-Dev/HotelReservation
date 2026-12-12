@@ -4,7 +4,7 @@ WORKDIR /App
 
 COPY ./Server/Server.slnx .
 COPY ./Server/Server.Domain/ ./Server.Domain/
-COPY ./Server/Server.Application/ ./Server.Application/
+COPY ./Server/Application/ ./Application/
 COPY ./Server/Presentation/ ./Presentation/
 COPY ./Server/Server.Infrastructure/ ./Server.Infrastructure/
 COPY ./Server/Server.CrossCutting/ ./Server.CrossCutting/

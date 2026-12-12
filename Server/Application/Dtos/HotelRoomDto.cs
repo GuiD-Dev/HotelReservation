@@ -1,7 +1,7 @@
 using Server.Domain.Entities;
 using Server.Domain.Enums;
 
-namespace Server.Application.DTOs;
+namespace Application.Dtos;
 
 public class HotelRoomDto
 {

@@ -1,5 +1,5 @@
-﻿using Server.Application.Interfaces;
-using Server.Application.Services;
+﻿using Application.Interfaces;
+using Application.Services;
 using Server.Infrastructure.DBContexts;
 using Server.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;

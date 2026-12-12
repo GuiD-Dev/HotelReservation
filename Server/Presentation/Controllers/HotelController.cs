@@ -1,5 +1,5 @@
-using Server.Application.DTOs;
-using Server.Application.Interfaces;
+using Application.Dtos;
+using Application.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Presentation.Controllers;

@@ -1,6 +1,6 @@
 using Server.Domain.ValueObjects;
 
-namespace Server.Application.DTOs;
+namespace Application.Dtos;
 
 public class AddressDto
 {

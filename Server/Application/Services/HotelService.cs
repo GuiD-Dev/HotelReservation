@@ -1,10 +1,10 @@
-﻿using Server.Application.DTOs;
-using Server.Application.Interfaces;
+﻿using Application.Dtos;
+using Application.Interfaces;
 using Server.Domain.Entities;
 using Server.Domain.Interfaces;
 using Server.Domain.ValueObjects;
 
-namespace Server.Application.Services;
+namespace Application.Services;
 
 public class HotelService(IHotelRepository repository) : IHotelService
 {
